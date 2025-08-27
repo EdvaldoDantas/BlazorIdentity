@@ -1,0 +1,41 @@
+﻿@page
+@model chat.Areas.Identity.Pages.Account.LoginModel
+@{
+    ViewData["Title"] = "Log in";
+}
+<h1>@ViewData["Title"]</h1>
+<div>
+    <div>
+        <form id="account" method="post">
+            <h2>Usa uma conta local para login</h2>
+            <hr />
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Input.Email"></label>
+                <input asp-for="Input.Email" class="form-control" />
+                <span asp-validation-for="Input.Email" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Input.Password"></label>
+                <input asp-for="Input.Password" class="form-control" />
+                <span asp-validation-for="Input.Password" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <div class="form-check">
+                    <input asp-for="Input.RememberMe" class="form-check-input" />
+                    <label asp-for="Input.RememberMe" class="form-check-label"></label>
+                </div>
+            </div>
+            <div style="margin:10px">
+                <button type="submit" class="btn btn-primary" id="">Log in</button>
+            </div>
+        </form>
+
+        <!--Link para cadastro-->
+        <div>
+            <p>
+                <a asp-page="./Register">Cadastrar uma nova conta</a>
+            </p>
+        </div>
+    </d>
+</div>

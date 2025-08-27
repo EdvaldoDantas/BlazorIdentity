@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Ekm Tech",
+  "classifications": [ "Blazor Web App","ASP.NET Core" ],
+  "name": "Blazor Web App with identity configured",
+  "identity": "Ekmtech.Blazor.Identity.Template",
+  "shortName": "blazoridentity",
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  },
+  "sourceName": "chat",
+  "preferNameDirectory": true
+}
